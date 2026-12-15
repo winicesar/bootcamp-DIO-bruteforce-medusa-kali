@@ -1,4 +1,4 @@
-[README(2).md](https://github.com/user-attachments/files/36359926/README.2.md)
+
 # Ataque de Força Bruta com Medusa e Kali Linux
 
 Projeto prático do desafio DIO sobre ataques de força bruta e password spraying em um ambiente controlado, com documentação das etapas, evidências e medidas de mitigação.
