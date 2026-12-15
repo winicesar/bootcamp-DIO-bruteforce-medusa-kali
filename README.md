@@ -1,4 +1,4 @@
-# bootcamp-DIO-bruteforce-medusa-kali# Ataque de Força Bruta com Medusa e Kali Linux
+Ataque de Força Bruta com Medusa e Kali Linux
 
 Projeto prático do desafio DIO sobre ataques de força bruta e password spraying em um ambiente controlado, com documentação das etapas, evidências e medidas de mitigação.
 
